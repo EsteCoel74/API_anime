@@ -191,6 +191,4 @@ namespace API_anime.Models
         public string small_image_url { get; set; }
         public string large_image_url { get; set; }
     }
-
-
 }
